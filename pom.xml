@@ -148,7 +148,7 @@
 
 	<build>
 		<plugins>
-			<!-- Esta pasta nao e um repositorio git: o qualifier do agregador/site usa o relogio,
+			<!-- O qualifier do agregador/site usa o relogio (cada build gera um site novo),
 			     em vez do timestamp do ultimo commit (jgit) configurado no parent. -->
 			<plugin>
 				<groupId>org.eclipse.tycho</groupId>
