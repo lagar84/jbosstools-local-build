@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+	<description>JBoss Tools - build local dos forks (sem VPE).</description>
+
+	<category-def name="tools" label="JBoss Tools (build local)">
+		<description>Features em uso: CDI Faces, Common, JST, JSF (sem editor visual), Hibernate, Maven.</description>
+	</category-def>
+	<category-def name="deps" label="JBoss Tools (build local) - dependencias">
+		<description>Features e bundles de suporte, instalados automaticamente quando necessario.</description>
+	</category-def>
+
+	<!-- features em uso -->
+	<feature id="org.jboss.tools.cdi.faces.feature"><category name="tools"/></feature>
+	<feature id="org.jboss.tools.common.feature"><category name="tools"/></feature>
+	<feature id="org.jboss.tools.jst.feature"><category name="tools"/></feature>
+	<feature id="org.jboss.tools.jsf.feature"><category name="tools"/></feature>
+	<feature id="org.hibernate.eclipse.feature"><category name="tools"/></feature>
+	<feature id="org.jboss.tools.hibernate.orm.runtime.feature"><category name="tools"/></feature>
+	<feature id="org.jboss.tools.maven.feature"><category name="tools"/></feature>
+	<feature id="org.jboss.tools.maven.sourcelookup.feature"><category name="tools"/></feature>
+
+	<!-- dependencias (features da base que entregam bundles exigidos) -->
+	<feature id="org.jboss.tools.common.core.feature"><category name="deps"/></feature>
+	<feature id="org.jboss.tools.common.ui.feature"><category name="deps"/></feature>
+	<feature id="org.jboss.tools.common.text.ext.feature"><category name="deps"/></feature>
+	<feature id="org.jboss.tools.foundation.feature"><category name="deps"/></feature>
+	<feature id="org.jboss.tools.usage.feature"><category name="deps"/></feature>
+
+	<!-- bundles exigidos que nao estao em nenhuma feature acima -->
+	<bundle id="org.jboss.tools.cdi.core"><category name="deps"/></bundle>
+	<bundle id="org.jboss.tools.cdi.xml"><category name="deps"/></bundle>
+	<bundle id="org.jboss.tools.common.verification"><category name="deps"/></bundle>
+	<!-- bibliotecas que o Eclipse 2026-06 nao traz (vem do Maven Central via target platform) -->
+	<bundle id="org.apache.commons.lang"><category name="deps"/></bundle>
+	<bundle id="org.apache.commons.exec"><category name="deps"/></bundle>
+	<bundle id="com.fasterxml.jackson.core.jackson-core"><category name="deps"/></bundle>
+	<bundle id="com.fasterxml.jackson.core.jackson-databind"><category name="deps"/></bundle>
+	<bundle id="com.fasterxml.jackson.core.jackson-annotations"><category name="deps"/></bundle>
+	<bundle id="org.apache.log4j"><category name="deps"/></bundle>
+	<bundle id="org.apache.velocity"><category name="deps"/></bundle>
+</site>
