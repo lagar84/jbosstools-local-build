@@ -89,3 +89,8 @@ Módulos sem alteração mantêm a versão antiga, e o p2 não os reinstala. O a
 3. Se preciso, atualize `tychoVersion` no parent.
 4. Rode o build e corrija os erros de compilação (mudanças de API do Eclipse/GEF/JDT).
 5. Teste a instalação num Eclipse JEE limpo, só com este site e o site do release.
+
+## Licença
+
+[Eclipse Public License 2.0](LICENSE) (EPL-2.0), a mesma família de licença do JBoss Tools. A maior parte do
+código do JBoss Tools está sob EPL 1.0, que permite a redistribuição sob versões posteriores da EPL.
