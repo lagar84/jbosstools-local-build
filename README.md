@@ -78,8 +78,10 @@ eclipsec.exe -nosplash -application org.eclipse.equinox.p2.director ^
 | `site/category.xml` | Conteúdo do update site. |
 | `build.cmd` | Atalho para o build. |
 
-O qualifier das versões vem do último commit que tocou cada módulo (jgit, configurado no parent).
-Módulos sem alteração mantêm a versão antiga, e o p2 não os reinstala. O agregador e o site usam o relógio.
+O qualifier das versões vem da hora do build (perfil `local-target` do parent), para todos os módulos:
+todos são recompilados contra a nova target platform e precisam de versão maior que a do JBoss Tools
+original que possa estar instalado. Pelo mesmo motivo, o perfil desliga o "baseline replace", que
+trocava os jars recém-compilados pelos binários publicados em download.jboss.org.
 
 ## Para portar para uma versão mais nova do Eclipse
 
